@@ -12,7 +12,7 @@ on:
 
 jobs:
   prepare:
-    uses: gardener/cc-utils/.github/workflows/prepare.yaml@805563f68ecd0b114bdbee68d82bb9ebd41c4676 # 1.2898.0
+    uses: gardener/cc-utils/.github/workflows/prepare.yaml@d7531218c93c14a778ca42047ef31a43b0ff80da # 1.2900.0
     with:
       mode: ${{ inputs.mode }}
     permissions:
@@ -27,7 +27,7 @@ jobs:
       packages: write
       id-token: write
     secrets: inherit
-    uses: gardener/cc-utils/.github/workflows/oci-ocm.yaml@805563f68ecd0b114bdbee68d82bb9ebd41c4676 # 1.2898.0
+    uses: gardener/cc-utils/.github/workflows/oci-ocm.yaml@d7531218c93c14a778ca42047ef31a43b0ff80da # 1.2900.0
     strategy:
       matrix:
         args:
